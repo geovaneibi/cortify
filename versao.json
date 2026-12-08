@@ -1,0 +1,24 @@
+{
+  "versao": "0.2-teste",
+  "data": "2026-12-07",
+  "instalador": {
+    "url": "https://github.com/geovaneibi/cortify/releases/download/v0.2-teste/Cortify-Setup-0.2-teste.exe",
+    "tamanho": 255793225,
+    "sha256": "3edbed7ac9e2ea25982dc473a47617ba1eb4ce130f7c8507797f92ec2f401a2a"
+  },
+  "portatil": {
+    "url": "https://github.com/geovaneibi/cortify/releases/download/v0.2-teste/Cortify-0.2-teste-portatil.zip",
+    "tamanho": 349684971,
+    "sha256": "3fbb7add0b0518e6880f69d9a65783306f31ed63d767eff4b755192b09d90564"
+  },
+  "novidades": [
+    "A IA acha a história inteira, da pergunta ao fecho, e cada corte começa e termina em frase completa.",
+    "O teaser do começo não corta mais a frase no meio.",
+    "Títulos conferidos: com acento, os mesmos números da fala e o nome de quem fala.",
+    "Legenda nova: frases curtas que quebram nas pausas, com a palavra falada numa caixa vermelha.",
+    "A capa mostra quem está falando, e não o maior rosto da tela.",
+    "A música de fundo começa num trecho forte, com volume constante e sem silêncios no meio.",
+    "Locução de abertura (opcional, em Configurações > Edição): uma voz diz quem fala e o quê antes do corte.",
+    "O Cortify avisa quando sair versão nova."
+  ]
+}
